@@ -1,0 +1,22 @@
+# Compilacion
+target/
+project/target/
+project/project/
+.bsp/
+.idea/
+
+# Salidas de ejecucion
+checkpoint/
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# Salidas del entrenamiento (se regeneran con ./start_training.sh)
+clustering/
+clustering_bisect/
+threshold
+threshold_bisect
+
+# Tabla del metodo del codo (copia en ../resultados_ejecucion)
+elbow_*.csv

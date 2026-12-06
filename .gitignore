@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Datos redundantes: online_retail.csv = training.csv + production.csv
+resources/online_retail.csv
+
+# Compilacion y salidas de ejecucion (sbt / Spark)
+target/
+project/target/
+project/project/
+.bsp/
+.idea/
+checkpoint/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Informe (se entrega aparte)
+main.tex
+SparkStreamingProject.pdf
